@@ -1,12 +1,12 @@
 # ExtraCastbars
 
 Adds a cast bar for:
-* Guardian GS2 (Whirling Wrath)
+* Guardian gs2 (Whirling Wrath)
 
 Improves the cast bar for:
 * Ranger Axe 5 (Whirling Defense)
 * Mesmer Sword 2 (Blurred Frenzy)
-* Mirage GS Ambush (Split Surge)
+* Mirage gs Ambush (Split Surge)
 * Engineer Rifle Ambush (Rocket Burst)
 * Warrior Sword F1 (Flaming Flurry)
 
