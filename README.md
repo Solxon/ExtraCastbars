@@ -15,6 +15,6 @@ Improves the cast bar for:
 * **Visibility:** Toggle individual cast bars for each skill listed above.
 
 ## Note
-This addon does not read or modify game memory itself but does rely on arcdps to function. 
-As it gives a competitive advantage it is considered an *illegal* addon, as such use it at your own discretion and dont use it in pvp or wvw.
-I am not responsible for any bans caused by this and if you are a anet representative that believes this addon breaks tos, please notify me so I can take it down.
+This addon does not read or modify game memory itself but does rely on arcdps to function. <br/>
+As it gives a competitive advantage it is considered an *illegal* addon, as such use it at your own discretion and dont use it in pvp or wvw. <br/>
+I am not responsible for any bans caused by this and if you are a anet representative that believes this addon breaks tos, please notify me so I can take it down. <br/>
