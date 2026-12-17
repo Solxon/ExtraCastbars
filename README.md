@@ -13,3 +13,6 @@ Improves the cast bar for:
 ## Options
 * **Move UI:** Unlocks the cast bar to reposition it.
 * **Visibility:** Toggle individual cast bars for each skill listed above.
+
+## Note
+This addon does not read or modify game memory itself but does rely on arcdps to function.
